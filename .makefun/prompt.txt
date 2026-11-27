@@ -1,0 +1,1 @@
+Enter the make.fun "Funniest Autocorrect Fail" bounty end to end: write one line under 200 characters that reads as a real autocorrect slip, ship it as a main.py entrypoint that writes the line to /output/entry.txt, push a public repo with the kit badges, then bundle the session and submit as @white-zombie.
